@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex | 智能体编排与增长黑客</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        clay: '#E0E5EC',
+                        fg: '#3D4852',
+                        muted: '#6B7280',
+                        accent: '#6C63FF',
+                        'accent-light': '#8B84FF',
+                        success: '#38B2AC',
+                        warning: '#F6AD55'
+                    },
+                    fontFamily: {
+                        display: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                        body: ['"DM Sans"', 'system-ui', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'ext': '9px 9px 16px rgb(163,177,198,0.6), -9px -9px 16px rgba(255,255,255,0.5)',
+                        'ext-hover': '12px 12px 20px rgb(163,177,198,0.7), -12px -12px 20px rgba(255,255,255,0.6)',
+                        'ext-sm': '5px 5px 10px rgb(163,177,198,0.6), -5px -5px 10px rgba(255,255,255,0.5)',
+                        'ins': 'inset 6px 6px 10px rgb(163,177,198,0.6), inset -6px -6px 10px rgba(255,255,255,0.5)',
+                        'ins-deep': 'inset 10px 10px 20px rgb(163,177,198,0.7), inset -10px -10px 20px rgba(255,255,255,0.6)',
+                        'ins-sm': 'inset 3px 3px 6px rgb(163,177,198,0.6), inset -3px -3px 6px rgba(255,255,255,0.5)',
+                    },
+                    animation: {
+                        'float': 'float 4s ease-in-out infinite',
+                        'float-delayed': 'float 4s ease-in-out infinite 2s',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #E0E5EC; }
+        ::-webkit-scrollbar-thumb { background: #A3B1C6; border-radius: 9999px; }
+        ::selection { background: #6C63FF; color: white; }
+    </style>
+</head>
+<body class="bg-clay text-fg font-body antialiased overflow-x-hidden relative">
+
+    <!-- 导航栏 -->
+    <nav class="fixed top-0 w-full z-50 bg-clay/60 backdrop-blur-xl border-b border-white/20 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 h-20 flex items-center justify-between">
+            <a href="#" class="text-2xl font-display font-bold tracking-tight text-fg">Alex.</a>
+            <div class="hidden md:flex space-x-8 items-center font-medium text-muted">
+                <a href="#projects" class="hover:text-accent transition-colors duration-300">项目实战</a>
+                <a href="#insights" class="hover:text-accent transition-colors duration-300">深度思考</a>
+                <a href="#team" class="hover:text-accent transition-colors duration-300">团队共创</a>
+                <a href="#contact" class="px-6 py-2.5 rounded-2xl text-accent shadow-ext hover:shadow-ext-hover hover:-translate-y-[1px] active:translate-y-[0.5px] active:shadow-ins-sm transition-all duration-300">
+                    连接彼此
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主视觉区域 -->
+    <header class="min-h-screen flex flex-col items-center justify-center relative px-6 overflow-hidden pt-32 pb-16" id="about">
+        <div class="absolute top-1/4 left-10 md:left-1/4 w-64 h-64 rounded-full shadow-ext animate-float opacity-70 pointer-events-none"></div>
+        <div class="absolute bottom-1/4 right-10 md:right-1/4 w-96 h-96 rounded-full shadow-ins-deep animate-float-delayed opacity-50 pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10 flex-grow flex flex-col justify-center">
+            <div class="inline-block px-6 py-2 rounded-full shadow-ins-sm mb-8 text-sm font-medium text-accent mx-auto">
+                🚀 聚焦 AI Orchestration 与高阶商业逻辑
+            </div>
+            <h1 class="text-6xl md:text-8xl lg:text-9xl font-display font-extrabold tracking-tight leading-tight mb-6">
+                构建系统<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-br from-accent to-accent-light pb-2">跨越周期。</span>
+            </h1>
+            <p class="text-lg md:text-2xl text-muted font-medium max-w-2xl mx-auto mb-12 leading-relaxed">
+                不仅是运营执行者，更是系统架构者。以机构级的严谨思维，结合最新 AI 智能体编排技术，寻找非共识的业务增长杠杆。
+            </p>
+        </div>
+
+        <!-- 悬浮数据仪表盘 (Stats) -->
+        <div class="w-full max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 relative z-10 mt-16">
+            <div class="rounded-3xl p-8 shadow-ext text-center hover:-translate-y-1 transition-transform duration-300">
+                <div class="text-4xl md:text-5xl font-display font-bold text-accent mb-2">250+</div>
+                <div class="text-muted font-medium">结构化 IP 矩阵沉淀</div>
+            </div>
+            <div class="rounded-3xl p-8 shadow-ext text-center hover:-translate-y-1 transition-transform duration-300">
+                <div class="text-4xl md:text-5xl font-display font-bold text-accent mb-2">100%</div>
+                <div class="text-muted font-medium">本地 Docker 节点覆盖</div>
+            </div>
+            <div class="rounded-3xl p-8 shadow-ext text-center hover:-translate-y-1 transition-transform duration-300">
+                <div class="text-4xl md:text-5xl font-display font-bold text-accent mb-2">Sharper</div>
+                <div class="text-muted font-medium">机构级逻辑输出标准</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 深度思考 (Insights) - 新增模块 -->
+    <section id="insights" class="py-32 px-6 max-w-7xl mx-auto">
+        <h2 class="text-4xl md:text-5xl font-display font-bold tracking-tight mb-20 text-center">认知沉淀</h2>
+        <div class="flex flex-col gap-10">
+            <!-- Memo 1 -->
+            <div class="w-full rounded-[32px] p-8 md:p-12 shadow-ext flex flex-col md:flex-row gap-8 items-center group cursor-pointer hover:shadow-ext-hover transition-all duration-300">
+                <div class="w-full md:w-1/4 h-32 rounded-2xl shadow-ins-deep flex items-center justify-center bg-clay text-4xl group-hover:scale-105 transition-transform">
+                    📄
+                </div>
+                <div class="w-full md:w-3/4">
+                    <div class="text-sm font-bold text-accent mb-2">Investment Memo Template</div>
+                    <h3 class="text-2xl font-display font-bold mb-4 text-fg">如何撰写机构级市场的竞争分析与备忘录</h3>
+                    <p class="text-muted leading-relaxed">
+                        拒绝泛泛而谈的模板。通过底层逻辑重构，采用更犀利的非共识视角审视市场天花板、团队壁垒以及护城河。基于宏观周期建立的独立判断框架。
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Memo 2 -->
+            <div class="w-full rounded-[32px] p-8 md:p-12 shadow-ext flex flex-col md:flex-row gap-8 items-center group cursor-pointer hover:shadow-ext-hover transition-all duration-300">
+                <div class="w-full md:w-1/4 h-32 rounded-2xl shadow-ins-deep flex items-center justify-center bg-clay text-4xl group-hover:scale-105 transition-transform">
+                    🧠
+                </div>
+                <div class="w-full md:w-3/4">
+                    <div class="text-sm font-bold text-success mb-2">Knowledge System</div>
+                    <h3 class="text-2xl font-display font-bold mb-4 text-fg">基于 PARA 框架的个人知识库自动化流</h3>
+                    <p class="text-muted leading-relaxed">
+                        利用 n8n 抓取多源 RSS 并通过大模型清洗、打标，最终自动归档至“第二大脑”。打通了从输入到处理再到输出的完整闭环，实现信息的高信噪比提纯。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 团队实战 (Team & Co-creation) - 新增模块 -->
+    <section id="team" class="py-32 px-6 bg-clay">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-display font-bold tracking-tight mb-20 text-center">核心战役</h2>
+            
+            <div class="rounded-[40px] p-8 md:p-16 shadow-ext relative overflow-hidden">
+                <!-- 装饰性光晕 -->
+                <div class="absolute -top-20 -right-20 w-64 h-64 bg-accent/20 rounded-full blur-3xl"></div>
+                
+                <div class="relative z-10">
+                    <div class="inline-block px-4 py-1 rounded-xl shadow-ins-sm mb-6 text-sm font-medium text-warning">
+                        🏆 重点赛事项目
+                    </div>
+                    <h3 class="text-3xl md:text-4xl font-display font-bold mb-6">GEO 生成式引擎优化实战记</h3>
+                    <p class="text-lg text-muted leading-relaxed mb-10 max-w-3xl">
+                        这是一场关于搜索未来定义的竞赛。我们在项目中探索了如何通过语义重塑和高频词频干预，大幅提升品牌在各类主流 AI 智能体中的引用权重和排序。
+                    </p>
+                    
+                    <div class="p-8 rounded-3xl shadow-ins-deep bg-clay mb-8">
+                        <h4 class="text-xl font-bold mb-4 text-fg">「第三组」群像 - 青春与代码的交响</h4>
+                        <p class="text-muted mb-6">
+                            不仅是代码层面的博弈，我们更用一部具有电影级运镜、日系青春动漫质感的校园纪录片，记录了团队备战的全过程。
+                        </p>
+                        <!-- 成员列表 (Neumorphic Pills) -->
+                        <div class="flex flex-wrap gap-4">
+                            <span class="px-5 py-3 rounded-xl shadow-ext text-fg font-medium">夏小冉</span>
+                            <span class="px-5 py-3 rounded-xl shadow-ext text-fg font-medium">陈新怡</span>
+                            <span class="px-5 py-3 rounded-xl shadow-ext text-fg font-medium">杜宇翔</span>
+                            <span class="px-5 py-3 rounded-xl shadow-ext text-fg font-medium">李思诚</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 精选项目区 (Projects) -->
+    <section id="projects" class="py-32 px-6 max-w-7xl mx-auto">
+        <h2 class="text-4xl md:text-5xl font-display font-bold tracking-tight mb-20 text-center">更多硬核实践</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+            <div class="rounded-[32px] p-8 md:p-10 shadow-ext group">
+                <div class="w-full h-48 rounded-3xl shadow-ins-deep mb-8 relative overflow-hidden flex items-center justify-center bg-clay">
+                    <div class="w-24 h-24 rounded-full bg-gradient-to-tr from-accent/40 to-accent-light/40 blur-xl group-hover:scale-150 transition-transform duration-700"></div>
+                    <span class="absolute text-4xl font-display font-bold text-fg/80 mix-blend-overlay">Agent IP</span>
+                </div>
+                <h3 class="text-2xl font-display font-bold mb-3">Agent is Coming: 智能体 IP 矩阵</h3>
+                <p class="text-muted leading-relaxed mb-6">
+                    从 0 到 1 策划并搭建涵盖 5 大业务板块的数字智能体 IP 矩阵。制定结构化写作 SOP，累计产出并沉淀 250 余篇高质量图文，实现跨平台高密度曝光。
+                </p>
+            </div>
+
+            <div class="rounded-[32px] p-8 md:p-10 shadow-ext group">
+                <div class="w-full h-48 rounded-3xl shadow-ins-deep mb-8 relative overflow-hidden flex items-center justify-center bg-clay">
+                    <div class="w-24 h-24 rounded-xl bg-gradient-to-tr from-success/40 to-blue-400/40 blur-xl group-hover:rotate-45 group-hover:scale-125 transition-transform duration-700"></div>
+                    <span class="absolute text-4xl font-display font-bold text-fg/80 mix-blend-overlay">Dify & Coze</span>
+                </div>
+                <h3 class="text-2xl font-display font-bold mb-3">基于 Intel Mac 的本地化部署与编排</h3>
+                <p class="text-muted leading-relaxed mb-6">
+                    解决多平台环境兼容问题，在本地通过 Docker 独立跑通 Dify 服务端。并在 Coze 平台定制开发英汉词典等自动化工作流节点。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 表单交互区 -->
+    <section id="contact" class="py-32 px-6">
+        <div class="max-w-2xl mx-auto rounded-[32px] p-8 md:p-16 shadow-ext">
+            <h2 class="text-3xl md:text-4xl font-display font-bold tracking-tight mb-4 text-center">开启深度对话</h2>
+            <p class="text-muted text-center mb-12">寻找非共识的同路人。</p>
+            
+            <form class="space-y-8" onsubmit="event.preventDefault(); alert('由于当前为静态页面演示，表单尚未连接后端 API。');">
+                <div>
+                    <label class="block text-sm font-medium text-fg mb-3 px-2">你的称呼</label>
+                    <input type="text" placeholder="例如：林经理 / 投资人" class="w-full h-14 px-6 rounded-2xl bg-clay shadow-ins-deep text-fg placeholder-muted outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-clay transition-all duration-300">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-fg mb-3 px-2">留言内容</label>
+                    <textarea rows="4" placeholder="探讨 AI 工作流、市场周期逻辑，或是单纯交个朋友..." class="w-full p-6 rounded-2xl bg-clay shadow-ins-deep text-fg placeholder-muted outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-clay transition-all duration-300 resize-none"></textarea>
+                </div>
+                <button type="submit" class="w-full py-4 rounded-2xl bg-accent text-white font-bold tracking-widest shadow-[9px_9px_16px_rgb(163,177,198,0.6),-9px_-9px_16px_rgba(255,255,255,0.5)] hover:shadow-[12px_12px_20px_rgb(163,177,198,0.7),-12px_-12px_20px_rgba(255,255,255,0.6)] hover:-translate-y-1 active:translate-y-1 active:shadow-[inset_4px_4px_8px_rgba(0,0,0,0.2)] transition-all duration-300">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 极简页脚 -->
+    <footer class="py-12 text-center text-muted font-medium">
+        <p>© 2026 Alex. 基于新拟物与 Apple 极简美学构建。</p>
+    </footer>
+
+</body>
+</html>
